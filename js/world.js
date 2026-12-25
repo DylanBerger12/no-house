@@ -8,11 +8,13 @@ import { SUITS, RANKS } from './rules.js';
 import { Felt } from './felt.js';
 const gl = new GLTFLoader(), tl = new THREE.TextureLoader();
 const COL = { 5: 0x8e1f22, 25: 0x1d5a35, 100: 0x1b1b1d, 500: 0x4a2a6b, 1000: 0xb8862b, 5000: 0xcfc8b8 };
+// a busy web server gets a few more tries; a file that is simply missing does not matter on the PC
+const again = async (f) => { for (let i = 0; ; i++) try { return await f(); } catch (e) { if (window.nh || i >= 2) throw e; await new Promise((r) => setTimeout(r, 400 * (i + 1))); } };
 export class World {
   constructor(stage, base = 'assets/', phone = false) { this.phone = phone; this.sfx = phone ? '_m' : ''; this.s = stage; this.miss = []; this.rooms = {}; }
-  tex = async (u, srgb = true) => { const t = await tl.loadAsync(u).catch((e) => { if (!u.includes('_m/')) throw e; return tl.loadAsync(u.replace('_m/', '/')); }); t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = 12; return t; };
+  tex = async (u, srgb = true) => { const t = await again(() => tl.loadAsync(u)).catch((e) => { if (!u.includes('_m/')) throw e; return tl.loadAsync(u.replace('_m/', '/')); }); t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = 12; return t; };
   opt = async (u, srgb) => { try { return await this.tex(u, srgb); } catch { this.miss.push(u); return null; } };
-  glb = async (u) => { try { return await gl.loadAsync(u).catch((e) => { if (!u.includes('_m/')) throw e; return gl.loadAsync(u.replace('_m/', '/')); }); } catch (e) { this.miss.push(u); console.warn('missing', u, e.message); return null; } };
+  glb = async (u) => { try { return await again(() => gl.loadAsync(u)).catch((e) => { if (!u.includes('_m/')) throw e; return gl.loadAsync(u.replace('_m/', '/')); }); } catch (e) { this.miss.push(u); console.warn('missing', u, e.message); return null; } };
   async load(step = () => {}) {
     const S = this.s.scene; const [table, chip, room, env] = await Promise.all([this.glb(`assets/models${this.sfx}/table.glb`), this.glb(`assets/models${this.sfx}/chip.glb`), this.glb(`assets/models${this.sfx}/room.glb`), null]); step(.35);
     if (env) { env.mapping = THREE.EquirectangularReflectionMapping; S.environment = env; S.environmentIntensity = 1; } else S.add(new THREE.AmbientLight(0x554a40, .8));

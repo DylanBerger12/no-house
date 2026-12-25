@@ -24,7 +24,7 @@ export class Sound {
     return (this._init = (async () => {
       const c = this.ctx = ctx || new AudioContext({ latencyHint: 'interactive', sampleRate: 48000 });
       this._graph(c);
-      const get = async (f) => { const r = await fetch(new URL(f, BASE)); if (!r.ok) throw new Error(`audio ${f}: ${r.status}`); return r; };
+      const get = async (f) => { let r; for (let i = 0; i < 4; i++) { r = await fetch(new URL(f, BASE)); if (r.status < 500) break; await new Promise((k) => setTimeout(k, 300 * (i + 1))); } if (!r.ok) throw new Error(`audio ${f}: ${r.status}`); return r; };
       const bank = await (await get('bank.json')).json(); this.sets = bank.sets;
       const load = async (f) => { try { return await c.decodeAudioData(await (await get(f)).arrayBuffer()); } catch (e) { console.warn('[sound]', f, e.message); return null; } };
       const jobs = Object.entries(bank.sets).map(async ([k, s]) => { this.buf[k] = (await Promise.all(s.files.map(load))).filter(Boolean); });

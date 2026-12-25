@@ -16,7 +16,7 @@ const webLoad = () => { for (const k of ['nohouse', 'nohouse-b']) try { const d 
 class Save { async load() { const d = window.nh ? await window.nh.load().catch(() => null) : webLoad(); this.data = merge(fresh(), d || {}); } put() { clearTimeout(this.h); this.h = setTimeout(() => window.nh ? window.nh.save(this.data) : webSave(this.data), 250); } now() { clearTimeout(this.h); window.nh ? window.nh.saveNow(this.data) : webSave(this.data); } }
 const quietSound = new Proxy({}, { get: (_t, k) => k === 'drag' ? () => ({ update() {}, stop() {} }) : k === 'then' ? undefined : () => {} });
 class App {
-  async boot() {
+  async boot() { window.__booting = 1;
     if (!window.nh || PHONE) document.body.classList.add('web'); if (PHONE) document.body.classList.add('phone'); const bar = document.querySelector('#load b'), step = (k) => { bar.style.width = Math.round(k * 100) + '%'; }; document.querySelectorAll('[data-w]').forEach((b) => b.onclick = () => window.nh?.[b.dataset.w]()); window.nh?.onState((s) => document.body.classList.toggle('max', s.max));
     this.save = new Save(); await this.save.load(); window.nh?.onBye(() => this.save.now()); step(.06); if (Qs.get('q')) this.save.data.set.quality = Qs.get('q');
     try { const m = await import('./audio.js'); if (Qs.get('mute')) throw Error('muted'); this.sound = new m.Sound(); await this.sound.init(); } catch (e) { console.warn('sound', e.message); this.sound = quietSound; } step(.15);
