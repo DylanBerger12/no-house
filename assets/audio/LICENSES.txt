@@ -1,0 +1,87 @@
+NO HOUSE - sound sources. Every recording is CC0 1.0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Edited by tools/audio_build.py. No attribution is required; it is kept here on purpose.
+The FSD50K collection itself is CC BY 4.0 (Fonseca et al.); only clips whose own licence is CC0 were taken from it.
+
+125166.wav | "soft-plastic-pings.aif" by alienistcog | original https://freesound.org/s/125166/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+13849.wav | "8.wav" by adcbicycle | original https://freesound.org/s/13849/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+14186.wav | "38.wav" by adcbicycle | original https://freesound.org/s/14186/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+159645.wav | "CHAIR,_WOODEN_SQUEAKS2.wav" by rightpurdy | original https://freesound.org/s/159645/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+188204.wav | "Wooden chair, slide scrape on wood floor.wav" by SpliceSound | original https://freesound.org/s/188204/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+19245.wav | "shuffle.wav" by deathpie | original https://freesound.org/s/19245/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+211246.wav | "PageRustle" by Tomoyo Ichijouji | original https://freesound.org/s/211246/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+217503.wav | "Shuffling cards (riffle) 03.WAV" by VKProduktion | original https://freesound.org/s/217503/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+256508.wav | "Riffle Card Shuffle" by Kodack | original https://freesound.org/s/256508/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+260121.wav | "Indoor adult murmur, small group.wav" by SpliceSound | original https://freesound.org/s/260121/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+260122.wav | "Indoor adult murmur, medium group.wav" by SpliceSound | original https://freesound.org/s/260122/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+260124.wav | "Indoor adult murmur, couple.wav" by SpliceSound | original https://freesound.org/s/260124/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+272022.wav | "Cup set Down" by aldenroth2 | original https://freesound.org/s/272022/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+276554.wav | "Tapping.wav" by GageThornton43 | original https://freesound.org/s/276554/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+319154.wav | "Index Card Flips (handle business paper mvmt) 02.wav" by cmorris035 | original https://freesound.org/s/319154/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+32912.wav | "glass being put down.wav" by ToddBradley | original https://freesound.org/s/32912/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+350879.wav | "mix deck" by nettimato | original https://freesound.org/s/350879/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+353105.wav | "place glass object.wav" by milpower | original https://freesound.org/s/353105/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+362431.wav | "basement Pravdi st. 24 160928_0260.wav" by AlexanderChe | original https://freesound.org/s/362431/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+389170.wav | "Fabric Flap.wav" by akennedybrewer | original https://freesound.org/s/389170/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+406270.wav | "hit - wooden 04.wav" by Anthousai | original https://freesound.org/s/406270/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+406273.wav | "hit - wooden 01.wav" by Anthousai | original https://freesound.org/s/406273/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+406276.wav | "hit - wooden 06.wav" by Anthousai | original https://freesound.org/s/406276/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+406277.wav | "hit - wooden 05.wav" by Anthousai | original https://freesound.org/s/406277/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+406278.wav | "hit - wooden 09.wav" by Anthousai | original https://freesound.org/s/406278/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+412550.wav | "deck of cards.wav" by hmilleo | original https://freesound.org/s/412550/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+423767.wav | "Card shuffling.mp3" by SomeoneCool14 | original https://freesound.org/s/423767/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+427389.wav | "Glass Tap" by zembacraftworks | original https://freesound.org/s/427389/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+82383.wav | "paper scrape 1.wav" by gynation | original https://freesound.org/s/82383/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+96130.wav | "Shuffle.wav" by BMacZero | original https://freesound.org/s/96130/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+96131.wav | "ShuffleAndBridge.wav" by BMacZero | original https://freesound.org/s/96131/ | via FSD50K https://zenodo.org/records/4060432 (copy https://huggingface.co/datasets/Fhrozen/FSD50k) | http://creativecommons.org/publicdomain/zero/1.0/
+bookFlip1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+bookFlip2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+bookFlip3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+bookPlace1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+bookPlace2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+bookPlace3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardFan1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardFan2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardPlace1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardPlace3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardShove1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardShove2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardShove3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardShove4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide5.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide6.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide7.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cardSlide8.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipLay1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipLay2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipLay3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsCollide1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsCollide2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsCollide3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsCollide4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle5.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsHandle6.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack3.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack5.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+chipsStack6.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cloth1.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cloth2.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+cloth4.ogg | Kenney, Casino Audio / RPG Audio | https://kenney.nl/assets/casino-audio https://kenney.nl/assets/rpg-audio (copy https://github.com/iwenzhou/kenney) | CC0 1.0
+footstep_carpet_000.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+footstep_carpet_001.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+footstep_carpet_003.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+impactGlass_light_000.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+impactGlass_light_001.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+impactGlass_light_003.ogg | Kenney, Impact Sounds 1.0 | https://kenney.nl/assets/impact-sounds (copy https://github.com/mge372585-png/kenney-audio-packs) | CC0 1.0
+
+room_ir.wav | calculated reverb impulse, made for this project | CC0 1.0

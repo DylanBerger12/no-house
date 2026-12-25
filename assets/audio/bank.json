@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "sampleRate": 48000,
+ "ir": "room_ir.wav",
+ "sets": {
+  "chip_chip_soft": {
+   "files": [
+    "chip_chip_soft_01.ogg",
+    "chip_chip_soft_02.ogg",
+    "chip_chip_soft_03.ogg",
+    "chip_chip_soft_04.ogg",
+    "chip_chip_soft_05.ogg",
+    "chip_chip_soft_06.ogg",
+    "chip_chip_soft_07.ogg",
+    "chip_chip_soft_08.ogg"
+   ],
+   "loud": -21.72,
+   "mix": -27,
+   "bus": "chips",
+   "pitch": 0.05,
+   "vol": 1.5,
+   "real": "real"
+  },
+  "chip_chip_med": {
+   "files": [
+    "chip_chip_med_01.ogg",
+    "chip_chip_med_02.ogg",
+    "chip_chip_med_03.ogg",
+    "chip_chip_med_04.ogg",
+    "chip_chip_med_05.ogg",
+    "chip_chip_med_06.ogg",
+    "chip_chip_med_07.ogg",
+    "chip_chip_med_08.ogg"
+   ],
+   "loud": -23.02,
+   "mix": -22,
+   "bus": "chips",
+   "pitch": 0.04,
+   "vol": 1.5,
+   "real": "real"
+  },
+  "chip_chip_hard": {
+   "files": [
+    "chip_chip_hard_01.ogg",
+    "chip_chip_hard_02.ogg",
+    "chip_chip_hard_03.ogg",
+    "chip_chip_hard_04.ogg",
+    "chip_chip_hard_05.ogg",
+    "chip_chip_hard_06.ogg",
+    "chip_chip_hard_07.ogg",
+    "chip_chip_hard_08.ogg"
+   ],
+   "loud": -21.36,
+   "mix": -17,
+   "bus": "chips",
+   "pitch": 0.04,
+   "vol": 1.2,
+   "real": "layered real"
+  },
+  "chip_felt_soft": {
+   "files": [
+    "chip_felt_soft_01.ogg",
+    "chip_felt_soft_02.ogg",
+    "chip_felt_soft_03.ogg",
+    "chip_felt_soft_04.ogg",
+    "chip_felt_soft_05.ogg",
+    "chip_felt_soft_06.ogg",
+    "chip_felt_soft_07.ogg",
+    "chip_felt_soft_08.ogg"
+   ],
+   "loud": -18.9,
+   "mix": -30,
+   "bus": "chips",
+   "pitch": 0.05,
+   "vol": 1.5,
+   "real": "layered real"
+  },
+  "chip_felt_med": {
+   "files": [
+    "chip_felt_med_01.ogg",
+    "chip_felt_med_02.ogg",
+    "chip_felt_med_03.ogg",
+    "chip_felt_med_04.ogg",
+    "chip_felt_med_05.ogg",
+    "chip_felt_med_06.ogg",
+    "chip_felt_med_07.ogg",
+    "chip_felt_med_08.ogg"
+   ],
+   "loud": -19.09,
+   "mix": -25,
+   "bus": "chips",
+   "pitch": 0.05,
+   "vol": 1.5,
+   "real": "layered real"
+  },
+  "chip_felt_hard": {
+   "files": [
+    "chip_felt_hard_01.ogg",
+    "chip_felt_hard_02.ogg",
+    "chip_felt_hard_03.ogg",
+    "chip_felt_hard_04.ogg",
+    "chip_felt_hard_05.ogg",
+    "chip_felt_hard_06.ogg",
+    "chip_felt_hard_07.ogg",
+    "chip_felt_hard_08.ogg"
+   ],
+   "loud": -19.11,
+   "mix": -20,
+   "bus": "chips",
+   "pitch": 0.05,
+   "vol": 1.5,
+   "real": "layered real"
+  },
+  "chip_wood_soft": {
+   "files": [
+    "chip_wood_soft_01.ogg",
+    "chip_wood_soft_02.ogg",
+    "chip_wood_soft_03.ogg",
+    "chip_wood_soft_04.ogg",
+    "chip_wood_soft_05.ogg",
+    "chip_wood_soft_06.ogg",
+    "chip_wood_soft_07.ogg",
+    "chip_wood_soft_08.ogg"
+   ],
+   "loud": -21.26,
+   "mix": -27,
+   "bus": "chips",
+   "pitch": 0.04,
+   "vol": 1.4,
+   "real": "layered real"
+  },
+  "chip_wood_med": {
+   "files": [
+    "chip_wood_med_01.ogg",
+    "chip_wood_med_02.ogg",
+    "chip_wood_med_03.ogg",
+    "chip_wood_med_04.ogg",
+    "chip_wood_med_05.ogg",
+    "chip_wood_med_06.ogg",
+    "chip_wood_med_07.ogg",
+    "chip_wood_med_08.ogg"
+   ],
+   "loud": -22.35,
+   "mix": -21.5,
+   "bus": "chips",
+   "pitch": 0.04,
+   "vol": 1.4,
+   "real": "layered real"
+  },
+  "chip_wood_hard": {
+   "files": [
+    "chip_wood_hard_01.ogg",
+    "chip_wood_hard_02.ogg",
+    "chip_wood_hard_03.ogg",
+    "chip_wood_hard_04.ogg",
+    "chip_wood_hard_05.ogg",
+    "chip_wood_hard_06.ogg",
+    "chip_wood_hard_07.ogg",
+    "chip_wood_hard_08.ogg"
+   ],
+   "loud": -20.36,
+   "mix": -16.5,
+   "bus": "chips",
+   "pitch": 0.04,
+   "vol": 1.4,
+   "real": "layered real"
+  },
+  "chip_settle": {
+   "files": [
+    "chip_settle_01.ogg",
+    "chip_settle_02.ogg",
+    "chip_settle_03.ogg",
+    "chip_settle_04.ogg",
+    "chip_settle_05.ogg",
+    "chip_settle_06.ogg"
+   ],
+   "loud": -19.75,
+   "mix": -28,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real hits, re-timed"
+  },
+  "chip_stack": {
+   "files": [
+    "chip_stack_01.ogg",
+    "chip_stack_02.ogg",
+    "chip_stack_03.ogg",
+    "chip_stack_04.ogg",
+    "chip_stack_05.ogg",
+    "chip_stack_06.ogg",
+    "chip_stack_07.ogg",
+    "chip_stack_08.ogg"
+   ],
+   "loud": -19.91,
+   "mix": -20.5,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real hits, re-timed"
+  },
+  "chip_riffle": {
+   "files": [
+    "chip_riffle_01.ogg",
+    "chip_riffle_02.ogg",
+    "chip_riffle_03.ogg",
+    "chip_riffle_04.ogg",
+    "chip_riffle_05.ogg",
+    "chip_riffle_06.ogg"
+   ],
+   "loud": -17.71,
+   "mix": -22,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real hits, re-timed + real handling"
+  },
+  "chip_splash": {
+   "files": [
+    "chip_splash_01.ogg",
+    "chip_splash_02.ogg",
+    "chip_splash_03.ogg",
+    "chip_splash_04.ogg",
+    "chip_splash_05.ogg",
+    "chip_splash_06.ogg",
+    "chip_splash_07.ogg"
+   ],
+   "loud": -15.2,
+   "mix": -17,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1,
+   "real": "real hits, re-timed"
+  },
+  "chip_grab": {
+   "files": [
+    "chip_grab_01.ogg",
+    "chip_grab_02.ogg",
+    "chip_grab_03.ogg",
+    "chip_grab_04.ogg",
+    "chip_grab_05.ogg",
+    "chip_grab_06.ogg"
+   ],
+   "loud": -20.06,
+   "mix": -25,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "chip_push": {
+   "files": [
+    "chip_push_01.ogg",
+    "chip_push_02.ogg",
+    "chip_push_03.ogg",
+    "chip_push_04.ogg",
+    "chip_push_05.ogg",
+    "chip_push_06.ogg"
+   ],
+   "loud": -14.3,
+   "mix": -24,
+   "bus": "chips",
+   "pitch": 0.03,
+   "vol": 1,
+   "real": "real friction grains + real hits"
+  },
+  "card_deal": {
+   "files": [
+    "card_deal_01.ogg",
+    "card_deal_02.ogg",
+    "card_deal_03.ogg",
+    "card_deal_04.ogg",
+    "card_deal_05.ogg",
+    "card_deal_06.ogg",
+    "card_deal_07.ogg",
+    "card_deal_08.ogg"
+   ],
+   "loud": -14.64,
+   "mix": -27.5,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "card_land": {
+   "files": [
+    "card_land_01.ogg",
+    "card_land_02.ogg",
+    "card_land_03.ogg",
+    "card_land_04.ogg",
+    "card_land_05.ogg",
+    "card_land_06.ogg",
+    "card_land_07.ogg",
+    "card_land_08.ogg"
+   ],
+   "loud": -21.32,
+   "mix": -28,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "card_flip": {
+   "files": [
+    "card_flip_01.ogg",
+    "card_flip_02.ogg",
+    "card_flip_03.ogg",
+    "card_flip_04.ogg",
+    "card_flip_05.ogg",
+    "card_flip_06.ogg",
+    "card_flip_07.ogg",
+    "card_flip_08.ogg"
+   ],
+   "loud": -21.73,
+   "mix": -27,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "layered real"
+  },
+  "card_slide": {
+   "files": [
+    "card_slide_01.ogg",
+    "card_slide_02.ogg",
+    "card_slide_03.ogg",
+    "card_slide_04.ogg",
+    "card_slide_05.ogg",
+    "card_slide_06.ogg"
+   ],
+   "loud": -12.17,
+   "mix": -31,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "shuffle_riffle": {
+   "files": [
+    "shuffle_riffle_01.ogg",
+    "shuffle_riffle_02.ogg",
+    "shuffle_riffle_03.ogg",
+    "shuffle_riffle_04.ogg",
+    "shuffle_riffle_05.ogg",
+    "shuffle_riffle_06.ogg",
+    "shuffle_riffle_07.ogg"
+   ],
+   "loud": -19.65,
+   "mix": -25,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1,
+   "real": "real"
+  },
+  "shuffle_bridge": {
+   "files": [
+    "shuffle_bridge_01.ogg",
+    "shuffle_bridge_02.ogg",
+    "shuffle_bridge_03.ogg",
+    "shuffle_bridge_04.ogg",
+    "shuffle_bridge_05.ogg",
+    "shuffle_bridge_06.ogg"
+   ],
+   "loud": -18.69,
+   "mix": -26,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1,
+   "real": "real"
+  },
+  "deck_square": {
+   "files": [
+    "deck_square_01.ogg",
+    "deck_square_02.ogg",
+    "deck_square_03.ogg",
+    "deck_square_04.ogg",
+    "deck_square_05.ogg",
+    "deck_square_06.ogg"
+   ],
+   "loud": -20.4,
+   "mix": -26,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "layered real"
+  },
+  "knuckle_tap": {
+   "files": [
+    "knuckle_tap_01.ogg",
+    "knuckle_tap_02.ogg",
+    "knuckle_tap_03.ogg",
+    "knuckle_tap_04.ogg",
+    "knuckle_tap_05.ogg",
+    "knuckle_tap_06.ogg",
+    "knuckle_tap_07.ogg"
+   ],
+   "loud": -21.43,
+   "mix": -25,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "layered real"
+  },
+  "hand_wave": {
+   "files": [
+    "hand_wave_01.ogg",
+    "hand_wave_02.ogg",
+    "hand_wave_03.ogg",
+    "hand_wave_04.ogg",
+    "hand_wave_05.ogg",
+    "hand_wave_06.ogg"
+   ],
+   "loud": -16.38,
+   "mix": -33,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "cash_bill": {
+   "files": [
+    "cash_bill_01.ogg",
+    "cash_bill_02.ogg",
+    "cash_bill_03.ogg",
+    "cash_bill_04.ogg",
+    "cash_bill_05.ogg",
+    "cash_bill_06.ogg",
+    "cash_bill_07.ogg"
+   ],
+   "loud": -21.48,
+   "mix": -29,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "cash_count": {
+   "files": [
+    "cash_count_01.ogg",
+    "cash_count_02.ogg",
+    "cash_count_03.ogg",
+    "cash_count_04.ogg",
+    "cash_count_05.ogg",
+    "cash_count_06.ogg"
+   ],
+   "loud": -19.84,
+   "mix": -27,
+   "bus": "cards",
+   "pitch": 0.03,
+   "vol": 1,
+   "real": "real flicks, re-timed"
+  },
+  "ui_click": {
+   "files": [
+    "ui_click_01.ogg",
+    "ui_click_02.ogg",
+    "ui_click_03.ogg",
+    "ui_click_04.ogg",
+    "ui_click_05.ogg",
+    "ui_click_06.ogg"
+   ],
+   "loud": -23.24,
+   "mix": -33,
+   "bus": "ui",
+   "pitch": 0.02,
+   "vol": 0.6,
+   "real": "real"
+  },
+  "glass_down": {
+   "files": [
+    "glass_down_01.ogg",
+    "glass_down_02.ogg",
+    "glass_down_03.ogg",
+    "glass_down_04.ogg",
+    "glass_down_05.ogg",
+    "glass_down_06.ogg",
+    "glass_down_07.ogg"
+   ],
+   "loud": -17.51,
+   "mix": -29,
+   "bus": "room",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real + 3 layered"
+  },
+  "chair": {
+   "files": [
+    "chair_01.ogg",
+    "chair_02.ogg",
+    "chair_03.ogg",
+    "chair_04.ogg",
+    "chair_05.ogg",
+    "chair_06.ogg"
+   ],
+   "loud": -19.02,
+   "mix": -31,
+   "bus": "room",
+   "pitch": 0.03,
+   "vol": 1.2,
+   "real": "real"
+  },
+  "drag_felt": {
+   "files": [
+    "drag_felt.ogg"
+   ],
+   "loud": -24,
+   "mix": -32,
+   "bus": "chips",
+   "pitch": 0,
+   "vol": 0,
+   "loop": [
+    0.25,
+    3.25
+   ],
+   "real": "real friction grains"
+  },
+  "drag_rattle": {
+   "files": [
+    "drag_rattle.ogg"
+   ],
+   "loud": -26,
+   "mix": -33,
+   "bus": "chips",
+   "pitch": 0,
+   "vol": 0,
+   "loop": [
+    0.25,
+    4.25
+   ],
+   "real": "real hits, re-timed"
+  },
+  "amb_murmur": {
+   "files": [
+    "amb_murmur.ogg"
+   ],
+   "loud": -30,
+   "mix": -50,
+   "bus": "room",
+   "pitch": 0,
+   "vol": 0,
+   "loop": [
+    0.25,
+    46.25
+   ],
+   "real": "real voices, behind a wall"
+  },
+  "amb_tone": {
+   "files": [
+    "amb_tone.ogg"
+   ],
+   "loud": -30,
+   "mix": -52,
+   "bus": "room",
+   "pitch": 0,
+   "vol": 0,
+   "loop": [
+    0.25,
+    37.25
+   ],
+   "real": "real room tone"
+  }
+ }
+}

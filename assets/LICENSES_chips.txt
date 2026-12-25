@@ -1,0 +1,1 @@
+Chip numbers: Libre Caslon Text, Copyright 2018 The Libre Caslon Text Project Authors, SIL Open Font License 1.1 (https://github.com/thundernixon/Libre-Caslon). Clay, mould and edge spot artwork: original, made by tools/chip_art.py.

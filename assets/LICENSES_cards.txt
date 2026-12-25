@@ -1,0 +1,4 @@
+NO HOUSE playing cards
+Court figures, suit pips and index letters: "SVG playing cards" by Adrian Kennard (RevK), released under CC0 public domain, https://www.me.uk/cards/ (source https://codeberg.org/RevK/SVG-playing-cards). Recoloured, resized and laid out again.
+Ornamental ace of spades, card back, card layout and linen normal map: original work for this project (tools/cards_art.mjs, tools/cards_art.py).
+No brand's ace, back, logo or name is used.

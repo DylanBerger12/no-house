@@ -1,0 +1,5 @@
+NO HOUSE uses:
+three.js (MIT), Rapier (Apache-2.0), N8AO (CC0/ISC, see app/vendor), Electron (MIT)
+Fonts: House Money (own work), Newsreader and Instrument Sans (SIL OFL 1.1)
+Sounds: CC0, listed per file in app/assets/audio/LICENSES.txt
+Table, chips, cards: see LICENSES_table.txt, LICENSES_chips.txt, LICENSES_cards.txt in app/assets
