@@ -1,7 +1,6 @@
 // Loads everything you see. Any asset that is missing gets a plain stand-in, so the game always runs.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 import { T, CHIP, DENOM, SEAT_DEG, at, facing, bodySpot } from './layout.js';
 import { CardArt } from './cards.js';
@@ -15,7 +14,7 @@ export class World {
   opt = async (u, srgb) => { try { return await this.tex(u, srgb); } catch { this.miss.push(u); return null; } };
   glb = async (u) => { try { return await gl.loadAsync(u).catch((e) => { if (!u.includes('_m/')) throw e; return gl.loadAsync(u.replace('_m/', '/')); }); } catch (e) { this.miss.push(u); console.warn('missing', u, e.message); return null; } };
   async load(step = () => {}) {
-    const S = this.s.scene; const [table, chip, room, env] = await Promise.all([this.glb(`assets/models${this.sfx}/table.glb`), this.glb(`assets/models${this.sfx}/chip.glb`), this.glb(`assets/models${this.sfx}/room.glb`), new HDRLoader().loadAsync('assets/tex/env.hdr').catch(() => (this.miss.push('env.hdr'), null))]); step(.35);
+    const S = this.s.scene; const [table, chip, room, env] = await Promise.all([this.glb(`assets/models${this.sfx}/table.glb`), this.glb(`assets/models${this.sfx}/chip.glb`), this.glb(`assets/models${this.sfx}/room.glb`), null]); step(.35);
     if (env) { env.mapping = THREE.EquirectangularReflectionMapping; S.environment = env; S.environmentIntensity = 1; } else S.add(new THREE.AmbientLight(0x554a40, .8));
     for (const q of [table, room]) { const bad = []; q?.scene.traverse((o) => { if (/stool|chair|lamp/i.test(o.name)) bad.push(o); }); for (const o of bad) o.removeFromParent(); }
     await this.buildTable(table?.scene); step(.55); if (room) { this.room = room.scene; room.scene.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = false; this.onRoomMesh?.(o); } }); S.add(room.scene); }
