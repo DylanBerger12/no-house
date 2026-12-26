@@ -55,12 +55,12 @@ export const STYLES = {
   counter:  { name: 'Counter',  noise: 0.01, bias: 0,     count: 1,    call: 0.78, bet: [0.1, 0.9],  think: 1.15, say: 'Remembers every card.' },
   shark:    { name: 'Shark',    noise: 0.0,  bias: 0,     count: 1,    call: 0.88, bet: [0.4, 1.0],  think: 0.75, say: 'Counts, and bets big for it.' },
 };
-export function decide(style, hand, rivals, seen, r = rnd) {
+export function decide(style, hand, rivals, seen, r = rnd, slip = 0) {
   const S = STYLES[style], t = total(hand); if (t.bust || t.n === 21) return 'stay'; if (t.n <= 11) return 'hit';
   const w = S.count ? unseen(seen) : unseen(hand), e = evaluate(hand, rivals, w); const bestDone = Math.max(0, ...rivals.filter((x) => x.done && !x.bust).map((x) => x.total));
   if (t.n < bestDone) return 'hit';                                     // staying below a finished hand can never win
   if (rivals.every((x) => x.done) && t.n > bestDone) return 'stay';     // already winning and last to act
-  return e.hit + S.bias + (r() - .5) * 2 * S.noise > e.stay ? 'hit' : 'stay';
+  return e.hit + S.bias + (r() - .5) * 2 * (S.noise + slip) > e.stay ? 'hit' : 'stay';
 }
 export function winners(players) { const live = players.filter((p) => !total(p.cards).bust); if (!live.length) return []; const m = Math.max(...live.map((p) => total(p.cards).n)); return live.filter((p) => total(p.cards).n === m); }
 // split a pot in whole $5 chips; odd chips go to the earliest seat left of the opener
@@ -72,11 +72,11 @@ export function chipsFor(v, nice = false) { const out = {}; for (const d of DENO
 
 // ---- career -------------------------------------------------------------------------
 export const ROOMS = [
-  { id: 0, name: 'Back Room',    sub: 'Behind the kitchen',  min: 5,   max: 50,    unlock: 0,      goal: 1500,   felt: [0.022, 0.095, 0.048], wood: 'walnut', lamp: 0xffdcb6, styles: ['careful', 'gambler', 'streaky', 'careful', 'steady', 'gambler'] },
-  { id: 1, name: 'The Lounge',   sub: 'Members after ten',   min: 25,  max: 250,   unlock: 1500,   goal: 7500,   felt: [0.012, 0.074, 0.044], wood: 'walnut', lamp: 0xffd8ae, styles: ['steady', 'gambler', 'streaky', 'steady', 'careful', 'counter'] },
-  { id: 2, name: 'Riverboat',    sub: 'Lower deck, no phones', min: 100, max: 1000, unlock: 7500,  goal: 40000,  felt: [0.010, 0.082, 0.062], wood: 'black',  lamp: 0xffdfbc, styles: ['steady', 'counter', 'gambler', 'streaky', 'steady', 'counter'] },
-  { id: 3, name: 'High Limit',   sub: 'By name only',        min: 500, max: 5000,  unlock: 40000,  goal: 200000, felt: [0.030, 0.088, 0.030], wood: 'black',  lamp: 0xffe4c6, styles: ['counter', 'steady', 'shark', 'gambler', 'counter', 'streaky'] },
-  { id: 4, name: 'The Penthouse', sub: 'Forty floors up',    min: 2500, max: 25000, unlock: 200000, goal: 1000000, felt: [0.008, 0.052, 0.030], wood: 'walnut', lamp: 0xffe6cc, styles: ['shark', 'counter', 'shark', 'counter', 'gambler', 'shark'] },
+  { id: 0, name: 'Back Room',    sub: 'Behind the kitchen',  min: 5,   max: 50,    slip: .34, unlock: 0,      goal: 1500,   felt: [0.007, 0.080, 0.036], wood: 'walnut', lamp: 0xfff0de, styles: ['careful', 'gambler', 'streaky', 'careful', 'steady', 'gambler'] },
+  { id: 1, name: 'The Lounge',   sub: 'Members after ten',   min: 25,  max: 250,   slip: .2, unlock: 1500,   goal: 7500,   felt: [0.005, 0.068, 0.042], wood: 'walnut', lamp: 0xffeeda, styles: ['steady', 'gambler', 'streaky', 'steady', 'careful', 'counter'] },
+  { id: 2, name: 'Riverboat',    sub: 'Lower deck, no phones', min: 100, max: 1000, slip: .1, unlock: 7500,  goal: 40000,  felt: [0.004, 0.072, 0.058], wood: 'black',  lamp: 0xfff1e2, styles: ['steady', 'counter', 'gambler', 'streaky', 'steady', 'counter'] },
+  { id: 3, name: 'High Limit',   sub: 'By name only',        min: 500, max: 5000,  slip: 0, unlock: 40000,  goal: 200000, felt: [0.012, 0.078, 0.022], wood: 'black',  lamp: 0xfff3e6, styles: ['counter', 'steady', 'shark', 'gambler', 'counter', 'streaky'] },
+  { id: 4, name: 'The Penthouse', sub: 'Forty floors up',    min: 2500, max: 25000, slip: 0, unlock: 200000, goal: 1000000, felt: [0.008, 0.052, 0.030], wood: 'walnut', lamp: 0xfff4ea, styles: ['shark', 'counter', 'shark', 'counter', 'gambler', 'shark'] },
 ];
 export const xpFor = (lvl) => Math.round(100 * lvl ** 1.45);
 export function addXp(p, n) { p.xp += n; let up = 0; while (p.xp >= xpFor(p.level)) { p.xp -= xpFor(p.level); p.level++; up++; } return up; }

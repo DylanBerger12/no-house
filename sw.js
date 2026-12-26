@@ -1,7 +1,7 @@
 // phone version: newest files when online, saved copies when offline
-const C = 'nohouse-1';
+const C = 'nohouse-2';
 self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n !== C).map((n) => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('message', (e) => e.waitUntil(caches.open(C).then((c) => Promise.all(e.data.map(async (u) => { if (!await c.match(u)) await c.add(u).catch(() => {}); })))));
 self.addEventListener('fetch', (e) => {
   const q = e.request; if (q.method !== 'GET' || !q.url.startsWith(self.location.origin)) return;

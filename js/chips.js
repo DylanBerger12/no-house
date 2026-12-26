@@ -1,7 +1,7 @@
 // Every chip on the table is a rigid body. Units outside: metres. Inside Rapier: metres * K.
 import * as THREE from 'three';
 import RAPIER from 'rapier';
-import { T, CHIP, DENOM, SEAT_DEG, at, inFelt, inTable, chipSpot } from './layout.js';
+import { T, CHIP, DENOM, SEAT_DEG, inFelt, inTable, chipSpot } from './layout.js';
 const K = 10, G = 9.81, V = THREE.Vector3, Q = THREE.Quaternion, UP = new V(0, 1, 0);
 export const ease = { io: (t) => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2, out: (t) => 1 - (1 - t) ** 3, in: (t) => t * t * t, mj: (t) => t * t * t * (10 - 15 * t + 6 * t * t) };
 const rr = (a, b) => a + Math.random() * (b - a);
@@ -42,7 +42,7 @@ export class Chips {
   throwChip(c, vel, spin) { c.st = 'dyn'; this.body(c, vel, spin); return c; }
   // ---- slots: neat stacks for a player
   slots(where, amount, perStack = 20, maxStacks = 12) { // -> [{d,p}] ; where = {x,z,rx,rz} centre and right-hand direction
-    const L = []; for (const d of [...DENOM].reverse()) { let n = amount[d] || 0; while (n > 0) { L.push([d, Math.min(perStack, n)]); n -= perStack; } } const st = L.slice(0, maxStacks), out = [], C = st.length > 9 ? 6 : st.length === 4 ? 2 : 3, rows = Math.ceil(st.length / C), s = CHIP.r * 2 + .0035;
+    const L = []; for (const d of [...DENOM].reverse()) { let n = amount[d] || 0; while (n > 0) { L.push([d, Math.min(perStack, n)]); n -= perStack; } } const st = L.slice(0, maxStacks), out = [], C = st.length > 9 ? 6 : st.length <= 4 ? 2 : 3, rows = Math.ceil(st.length / C), s = CHIP.r * 2 + .0035;
     st.forEach(([d, n], i) => { const row = Math.floor(i / C), col = i % C, off = (col - (Math.min(C, st.length - row * C) - 1) / 2) * s, dr = (row - (rows - 1) / 2) * s * .96, x = where.x + where.rx * off + where.rz * dr, z = where.z + where.rz * off - where.rx * dr; for (let k = 0; k < n; k++) out.push({ d, p: new V(x + rr(-.0005, .0005), (where.y || 0) + CHIP.h * (k + .5) + .00004 * k, z + rr(-.0005, .0005)), k, stack: i }); }); return out;
   }
   // fly along a small arc into place. Returns a promise. Sounds come from the caller through onLand.

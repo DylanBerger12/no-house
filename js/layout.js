@@ -1,29 +1,27 @@
-// Shared table geometry (v3: ALL GREEN rectangular table seen from above at a slight angle; no people). Units: metres.
-// Origin = middle of the felt surface. +Y up, +Z towards YOU (bottom of the screen), dealer side at -Z (top of the screen).
+// Shared table geometry (v4: small, close table; everything readable from above). Units: metres.
+// Origin = middle of the felt surface. +Y up, +Z towards YOU (bottom of the screen), -Z = top of the screen. Every card lies upright for YOU.
 export const T = {
-  hx: 0.95, hz: 0.64,              // felt: rectangle x -hx..hx, z -hz..hz, corner radius .06. Everything lies on it.
-  wood: 0.018, woodY: 0.004,       // thin stitched LEATHER trim strip between felt and edge, 18 mm wide, top 4 mm above the felt
-  rail: 0.080,                     // solid WOOD edge all around, rounded, crown at y=+0.030, outer corner radius .14, leather caps on the four corners
-  corner: 0.06, floor: -0.92,
-  tray: { x0: -0.26, x1: 0.26, z0: -0.605, z1: -0.500, y: 0.0215 },  // chip rack standing on the felt; y = centre line of the chips lying in it
-  deck: [0.36, -0.52], discard: [-0.36, -0.52],
-  pot: [0, -0.05], potR: 0.15,
+  hx: 0.68, hz: 0.40,              // felt: rectangle x -hx..hx, z -hz..hz, corner radius .05
+  wood: 0.014, woodY: 0.004,       // stitched LEATHER trim strip between felt and edge
+  rail: 0.055,                     // solid WOOD edge, rounded, crown at y=+0.026, outer corner radius .11, leather caps on the four corners
+  corner: 0.05, floor: -0.92,
+  tray: { x0: -0.13, x1: 0.13, z0: -0.375, z1: -0.275, y: 0.0215 },  // chip rack standing on the felt, 6 lanes; y = centre line of the chips
+  deck: [0.385, 0.295], discard: [-0.385, 0.295],
+  pot: [0, 0.022], potR: 0.088, chipR: 0.066,                          // chipR = printed chip circle of a seat
+  box: [0.232, 0.160],                                               // printed card box of a seat (x, z)
 };
 export const CHIP = { r: 0.0195, h: 0.0033 };
-export const CARD = { w: 0.063, h: 0.088, t: 0.00030, r: 0.0035 };
-// seats in dealing order (clockwise from the dealer's left hand). x,z = point on the felt edge, n = direction pointing away from the table. Seat 3 is always YOU.
+export const CARD = { w: 0.105, h: 0.147, t: 0.00036, r: 0.0058 };   // jumbo cards, easy to read from above
+// seats clockwise. c = middle of the card box, k = middle of the chip circle, n = direction pointing away from the table. Seat 3 is always YOU.
 export const SEATS = [
-  { x: 0.60, z: -T.hz, nx: 0, nz: -1 }, { x: T.hx, z: -0.16, nx: 1, nz: 0 }, { x: T.hx, z: 0.27, nx: 1, nz: 0 },
-  { x: 0, z: T.hz, nx: 0, nz: 1 },
-  { x: -T.hx, z: 0.27, nx: -1, nz: 0 }, { x: -T.hx, z: -0.16, nx: -1, nz: 0 }, { x: -0.60, z: -T.hz, nx: 0, nz: -1 },
+  { c: [0.145, -0.180], k: [0.205, -0.327], nx: 0, nz: -1 }, { c: [0.415, -0.180], k: [0.415, -0.327], nx: 0, nz: -1 }, { c: [0.548, 0.080], k: [0.595, 0.232], nx: 1, nz: 0 },
+  { c: [0, 0.232], k: [0.196, 0.305], nx: 0, nz: 1 },
+  { c: [-0.548, 0.080], k: [-0.595, 0.232], nx: -1, nz: 0 }, { c: [-0.415, -0.180], k: [-0.415, -0.327], nx: 0, nz: -1 }, { c: [-0.145, -0.180], k: [-0.205, -0.327], nx: 0, nz: -1 },
 ];
-export const SEAT_DEG = [0, 1, 2, 3, 4, 5, 6];                 // seat ids (kept under the old name)
-export const at = (seat, off) => { const s = SEATS[seat]; return [s.x + s.nx * off, s.z + s.nz * off]; };   // off > 0 = away from the felt
-export const facing = (seat) => Math.atan2(SEATS[seat].nx, SEATS[seat].nz);   // rotation.y so that an object whose front is -Z looks straight at the table
-export const cardSpot = (seat) => at(seat, seat === 3 ? -0.235 : SEATS[seat].nx ? -0.225 : -0.21);   // middle of the 0.14 x 0.11 card box
-export const chipSpot = (seat) => at(seat, seat === 3 ? -0.075 : -0.07);                                    // middle of the seat's chip area, on the felt
-export const bodySpot = (seat) => at(seat, 0.40);
-export const DEALER = [0, -0.89];
+export const SEAT_DEG = [0, 1, 2, 3, 4, 5, 6];
+export const facing = () => 0;                                 // everything is laid out upright for the player
+export const cardSpot = (seat) => SEATS[seat].c;
+export const chipSpot = (seat) => SEATS[seat].k;
 export const DENOM = [5, 25, 100, 500, 1000, 5000];
 export const inFelt = (x, z) => Math.abs(x) <= T.hx && Math.abs(z) <= T.hz;
 export const inTable = (x, z, o = T.wood + T.rail) => Math.abs(x) <= T.hx + o && Math.abs(z) <= T.hz + o;
